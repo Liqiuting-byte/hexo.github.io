@@ -12,7 +12,7 @@
     "version": "8.0.0"
   },
   "dependencies": {
-    "glob": "^11.0.3",
+    "glob": "^13.0.0",
     "hexo": "^8.0.0",
     "hexo-backlink": "^0.1.4",
     "hexo-fs": "^5.0.0",
